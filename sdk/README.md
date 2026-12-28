@@ -5,8 +5,8 @@ Small ESM SDK for writing Wassel guest plugins in JavaScript. It wraps the
 Fetch-inspired primitives:
 
 ```js
-import { createApp, json, html, escapeHtml } from './sdk/index.js';
-import { database, createGuestApplication } from './sdk/runtime.js';
+import { createApp, json, html, escapeHtml } from './sdk/src/index.js';
+import { database, createGuestApplication } from './sdk/src/runtime.js';
 
 const app = createApp({ database });
 
